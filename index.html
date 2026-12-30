@@ -32,25 +32,27 @@
 <main>
 
 <h1>Privacy Policy</h1>
-<p class="sub">Double Progression · last updated 28 October 2026</p>
+<p class="sub">Double Progression · last updated 30 December 2026 · app version 2.0.0 · <a href="#sk" lang="sk">Slovenská verzia</a></p>
 
 <div class="card">
   <p class="lead" style="margin:0"><strong>Your training stays on your phone.</strong>
-  There is no account to create, no advertising, and no server of ours that your training
-  is sent to. Your sets, body data and notes never leave your phone unless you yourself
-  switch on a backup. The app does send anonymous usage statistics (which screens are
-  opened, where people stop), which you can turn off in settings, and purchases of Plus
+  There is no account to create, no advertising, and no server of ours that your training or your
+  clients' data is sent to. Your weights, reps, body data and notes leave your phone only if you
+  send or back them up yourself (a file, the share menu, your calendar), or through Android's own
+  backup if you have it switched on. The app does send anonymous usage statistics (which screens are
+  opened, where people stop, how long a finished workout took and how many exercises and sets it had),
+  which you can turn off in settings, and purchases of Plus and Coach
   are processed by Google Play and verified by RevenueCat — see below.</p>
 </div>
 
 <p>This policy explains what the app stores, what leaves your device and what does not.
-It covers the Double Progression mobile app for Android and iOS, published by <strong>Martin Lancarič</strong>.</p>
+It covers the Double Progression mobile app for Android, published by <strong>Martin Lancarič</strong>.</p>
 
 <h2>What the app stores on your device</h2>
 
-<p>All of the following is written to your phone's private app storage. It is not
-transmitted anywhere, it is not readable by other apps, and it is deleted when you
-uninstall Double Progression.</p>
+<p>All of the following is written to your phone's private app storage. Apart from the few values listed
+under "Usage statistics" below, the app sends none of it to us, other apps cannot read it, and it is deleted
+when you uninstall Double Progression. The ways it can leave your phone are described below.</p>
 
 <table>
 <tr><th>What</th><th>Why the app keeps it</th></tr>
@@ -59,33 +61,62 @@ uninstall Double Progression.</p>
 <tr><td>Sex, if you choose to state it</td><td>Used for one purpose only: strength standards, which differ by sex. It never changes the training the app prescribes.</td></tr>
 <tr><td>Training days, planned days, notes, recovery items</td><td>Calendar, streaks, planning</td></tr>
 <tr><td>Your plans and settings</td><td>So the app works the way you left it</td></tr>
+<tr><td>Your Plus or Coach purchase status</td><td>So paid features work offline</td></tr>
+<tr><td>If calendar sync is on: the chosen calendar's name and account (this can be your e-mail address), the IDs of the events the app created, and an identifier of your phone</td><td>To keep the events up to date and to notice that the app was moved to another phone. None of it is sent to us.</td></tr>
+<tr><td>In coach mode: client profiles, client cards, plan templates, optional PIN, and an identifier of your phone</td><td>So a trainer can plan and log for clients (see below). The identifier is never sent to us; it only lets the app recognise that it was moved to a new phone without the clients' files.</td></tr>
 </table>
 
-<p>You may delete any of it inside the app, and uninstalling removes all of it.</p>
+<p>You may delete any of it inside the app, and uninstalling removes all of it from the phone. Android's
+system backup and files you saved or sent yourself are separate copies — see below.</p>
+
+<h2 id="coach">Coach mode: data about your clients</h2>
+<p>If you turn on coach mode, you can keep profiles of other people on your phone: a name, the
+training log (weights, reps, body weight, height, sex, notes), plans, and a client card with goal,
+expectations, year of birth, training preferences, exercises to leave out, a free-text note and
+<strong>injuries and limitations</strong>. You can also save your own plan templates.</p>
+<ul>
+  <li>All of this is stored only on your phone and we have no access to it. Usage statistics never contain a
+      client's name or anything from their card. They can contain a few figures about a client's workout, such
+      as its duration and the number of exercises and sets (listed below).</li>
+  <li>It can leave your phone only in the ways described below: a plan or summary you share, a backup
+      file you make, and — for the list of client names and your templates — Android's system backup.</li>
+  <li><strong>You are responsible for your clients' data.</strong> Injuries are health data and you need
+      your client's explicit consent for them. The app lets you record that the client agreed, and when,
+      and reminds you of it, but it does not obtain the consent for you and does not stop you from saving.</li>
+  <li>Deleting a client in the app removes their data from your phone. Backup files and plan files you
+      have already saved or sent are not changed.</li>
+  <li>Are you a client of a trainer who uses the app? Ask your trainer to show, correct or delete your
+      data. We do not have it.</li>
+</ul>
 
 <h2>What can leave your device — and only if you ask</h2>
 
-<h3>Backup to your own Google Drive</h3>
-<p>Off by default. If you turn it on, the app signs you in with Google and writes a copy
-of your training data to <strong>your own Google Drive</strong>, into the hidden
-application folder (<code>appDataFolder</code>).</p>
-<ul>
-  <li>The scope requested is <code>drive.appdata</code> — the narrowest Google Drive offers.
-      The app <strong>cannot see, list or read any other file</strong> in your Drive.</li>
-  <li>The backup is in your Drive, under your Google account. We have no server and no
-      copy of it. We cannot read it.</li>
-  <li>Your Google e-mail address is shown in the app so you know which account is
-      connected. It is held in memory only and is not stored or transmitted to us.</li>
-  <li>You can disconnect at any time, and delete the backup from your Google account's
-      app-data settings.</li>
-</ul>
-<p>A backup made entirely into your own cloud storage, which the developer cannot
-access, is not collection of your data by us — and it is not declared as such in the
-Google Play Data safety section.</p>
+<h3>Sharing a plan or a summary</h3>
+<p>A trainer can send a client's plan as a file, or a monthly summary as text, through your phone's
+share menu. Nothing is sent until you choose the app and the recipient; that app then handles it under
+its own rules. The plan file contains the plan with the notes on its exercises, an internal plan ID, a
+version number and the time it was made. It does not contain the training log or the client card. The
+client's name is added to the file name only if you tick it. Before sending, check that the plan name and
+exercise notes contain nothing you do not want to share. The monthly summary contains only the period and
+counts (active days, plan workouts, sets, different exercises), without names or notes.</p>
 
-<h3>Buying Plus (in-app purchases)</h3>
-<p>Only if you open the Plus screen, buy or restore a purchase, or have an active Plus
-subscription. Anyone who never does any of this never contacts these services.</p>
+<h3>Backup to a file or the clipboard</h3>
+<p>Only when you ask for it. You can save a backup to a place you pick, send it through the share menu, or
+copy it to the clipboard. It holds your training data and, in coach mode, <strong>all your clients' data
+including injuries</strong>. It is compressed but <strong>not encrypted</strong>, so keep it somewhere safe.
+A backup with clients cannot be copied to the clipboard.</p>
+
+<h3>Importing a file</h3>
+<p>You can restore a backup or import a plan from a file you pick, or open a plan file from another app in
+Double Progression. The file is read on your phone and is not uploaded anywhere.</p>
+
+<h3>Backup to Google Drive</h3>
+<p><strong>Not available in the current version of the app.</strong> Nothing is uploaded to Google Drive.
+If we turn it on later, this page will be updated first.</p>
+
+<h3>Buying Plus or Coach (in-app purchases)</h3>
+<p>Only if you open the Plus or Coach screen, buy or restore a purchase, or have an active Plus or Coach
+purchase. Anyone who never does any of this never contacts these services.</p>
 <ul>
   <li><strong>Google Play</strong> handles the payment. Your card and billing details go to
       Google only; we never see them. Google's own privacy policy applies.</li>
@@ -95,11 +126,11 @@ subscription. Anyone who never does any of this never contacts these services.</
       details (product, price, currency, dates, order ID), basic technical information
       (app version, Android version, store country and language) and, as with any
       connection, your IP address.</li>
-  <li>If you bought Plus (a subscription or for life), the app checks with RevenueCat when
+  <li>If you bought Plus (a subscription or for life) or Coach (a subscription), the app checks with RevenueCat when
       it starts whether it is still valid, so that a subscription cancelled or a purchase
       refunded outside the app ends in the app too.</li>
   <li>RevenueCat acts as our processor. It receives <strong>none of your training data</strong>
-      — no sets, body weight, height or plans. Its privacy policy:
+      — no sets, body weight, height or plans — and no data about your clients. Its privacy policy:
       <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</li>
   <li>Purchase records are kept as long as needed to provide what you bought and as tax and
       accounting law requires. To ask for them to be deleted, write to the address below.</li>
@@ -110,15 +141,56 @@ subscription. Anyone who never does any of this never contacts these services.</
 (<em>Usage statistics</em>). It helps us see where people get stuck — for example how many
 finish the intro, build a plan or complete their first workout.</p>
 <ul>
-  <li><strong>What is sent:</strong> app events such as "intro page 2 viewed", "plan
-      generator opened", "workout started / finished", "Plus screen opened"; the few settings
-      needed to read them (number of training days and minutes chosen in the plan
-      generator, goal and experience level, name of a ready-made plan); and technical data
-      collected automatically by Firebase — a random app-instance ID, device model, Android
-      version, app version, language, approximate country/region derived from the IP
-      address, and time spent in the app.</li>
-  <li><strong>What is never sent:</strong> your logged sets, weights, body weight, height,
-      sex, notes, the content of your plans, your name or e-mail.</li>
+  <li><strong>What is sent:</strong> app events, each with only the few values listed here:
+    <ul>
+      <li>intro: "page N viewed", "skipped on page N", "intro finished", the first tap on the plan
+          preview (not what you picked), and which way you chose to start (generated plan, ready-made or
+          own plan, import from a file, quick log, coach mode, skip);</li>
+      <li>plan generator: opened, second step reached, "Build plan" tapped with the number of
+          training days per week, minutes per session, goal, experience level and — for the
+          "skill" goal — which skill tree (in a client's profile none of these answers are sent);
+          generated or own plan saved;</li>
+      <li>first workout after saving a plan: which day you planned it for (only "today", "tomorrow" or
+          "later", never the date or time), or that you skipped this step;</li>
+      <li>plans: which ready-made plan was set as active (its name, or just "custom" /
+          "generated");</li>
+      <li>workouts: a workout opened (with the same plan name), the first set ticked off, a set saved in
+          the quick log, a quick-log workout confirmed;</li>
+      <li><strong>workout finished:</strong> the plan name, how long the workout took in seconds
+          (counted from opening it, at most 4 hours), <em>how many</em> exercises you completed and
+          <em>how many</em> sets you ticked off — only these counts, never what you lifted;</li>
+      <li><strong>node completed:</strong> which skill tree and which level of it (how far
+          people get in the trees);</li>
+      <li>entry test: which category was opened and whether the result was applied;</li>
+      <li>Plus and Coach: purchase screen opened (and which feature prompted it), purchase button tapped,
+          and the result (success, cancelled, unavailable, pending — payment awaiting approval, already
+          owned — the product is already on your Google Play account), with the plan type and whether it was
+          Plus or Coach;</li>
+      <li>backup: that a backup was made (saved to a file, shared or copied to the clipboard) or restored
+          (from a file or the clipboard, and whether it worked) — never its content;</li>
+      <li>plan files: that a plan was sent (the ready-made plan's name, or just "custom" / "generated") or
+          imported (saved, replaced, already had it, or failed, with a short error code such as "not a plan
+          file" or "file too large");</li>
+      <li>coach mode: turned on or off; a client added, archived or deleted; switched between you and a
+          client (only which of the two); intake form opened, saved or skipped; how a client's plan was
+          started (from scratch, generator, template, import); a template saved, used or deleted — no names,
+          IDs or answers;</li>
+      <li>workout, plan, skill-tree and entry-test events also say whether they happened in your own
+          profile or in a client's profile (only "owner" or "client"). So when a trainer logs a client's
+          workout, its duration and its number of exercises and sets are sent the same way;</li>
+      <li>which screens are opened (their internal names, e.g. "plan", "trees", "clients"), whether you
+          have Plus (none / monthly / yearly / lifetime) and Coach (none / monthly / yearly), and whether
+          coach mode is on;</li>
+    </ul>
+    plus technical data collected automatically by Firebase — a random app-instance ID, device
+    model, Android version, app version, language, approximate country/region derived from the IP
+    address, and time spent in the app. The duration and the counts of exercises and sets of a
+    finished workout can be considered information about physical activity (Google Play calls it
+    "fitness info"); that is why we state it here and in the Google Play Data safety form.</li>
+  <li><strong>What is never sent:</strong> your logged weights or any other load, the reps of
+      individual sets, RPE, body weight, height, sex, notes, the content or names of your own
+      plans, the names of exercises from your log, your name or e-mail, and nothing that would identify a client
+      or come from their card.</li>
   <li>The advertising ID is not collected, ad personalisation is off, Google signals are
       off and the data is not linked to Google Ads.</li>
   <li><strong>Google Ireland Ltd. / Google LLC</strong> process the data as our processor.
@@ -143,11 +215,14 @@ calendar sync copies the events to its servers, as it does with any event you ad
 involved and nothing is sent over the network.</p>
 
 <h3>Android system backup</h3>
-<p>If your phone has Android's own backup switched on, the app's settings and training
-data are included in it, so they come back when you set up a new phone. This backup is
-made by Android into your Google account, is end-to-end encrypted with your screen-lock
-PIN, pattern or password, and is created only on phones that support that encryption.
-Neither we nor Google can read it. You control it in your phone's backup settings.</p>
+<p>If your phone has Android's own backup switched on, the app's settings and <strong>your own</strong>
+training data are included in it, so they come back when you set up a new phone. In coach mode it also
+includes the <strong>list of your clients' names</strong> and your plan templates, but <strong>not</strong>
+your clients' training logs or client cards — use a backup file for those. The cloud backup is made by
+Android into your Google account, is end-to-end encrypted with your screen-lock PIN, pattern or password,
+and is created only on phones that support that encryption. Neither we nor Google can read it. A direct
+phone-to-phone transfer copies the same things straight to your new phone. You control this in your phone's
+settings.</p>
 
 <h2>What the app never does</h2>
 <ul>
@@ -155,18 +230,19 @@ Neither we nor Google can read it. You control it in your phone's backup setting
   <li>No tracking across other apps or websites</li>
   <li>No crash-reporting service</li>
   <li>No user accounts on our side; we run no server that holds your data</li>
-  <li>No sale of data, ever. The only outside services involved are Google Play and
-      RevenueCat for purchases, and Firebase for usage statistics, as described above</li>
+  <li>No sale of data, ever. The app itself uses Google Play and RevenueCat for purchases and Firebase
+      for usage statistics, as described above. It may also ask you to rate it in Google Play's own review
+      window. Links you tap (for example a technique video search on YouTube) open in your browser or
+      another app, under their own rules</li>
   <li>No location, contacts, microphone, camera or photo access</li>
 </ul>
 
 <h2>Retention and deletion</h2>
-<p>We retain no training data, because we receive none. Usage statistics are kept for 14
+<p>We retain no training log, because we receive none — only the usage statistics described above, which are kept for 14
 months. Purchase records are described
-under "Buying Plus" above. Data on your device lasts until you
-delete it in the app or uninstall Double Progression. A Google Drive backup lasts until you delete
-it from your own Google account — in your Google account settings, under the connected
-apps' data.</p>
+under "Buying Plus or Coach" above. Data on your device, including your clients' data, lasts until you
+delete it in the app or uninstall Double Progression. Backup and plan files last until you delete them where
+you saved or sent them.</p>
 
 <h2 id="delete">Deleting your data</h2>
 <p>To ask for your data to be deleted, e-mail
@@ -175,21 +251,25 @@ with the subject "Delete my data". You do not need an account and you do not hav
 We reply within 30 days.</p>
 <ul>
   <li><strong>Training data</strong> (sets, body weight, plans, notes) is only on your phone:
-      delete it in the app or uninstall the app. A Google Drive backup is deleted in your Google
-      account settings, under the connected apps' data.</li>
+      delete it in the app or uninstall the app. Backup files are deleted where you saved them, Android's
+      system backup in your phone's backup settings.</li>
+  <li><strong>Clients' data (coach mode):</strong> delete the client in the app, or uninstall the app.
+      Delete backup and plan files where you saved or sent them.</li>
   <li><strong>Usage statistics:</strong> switch off <em>Usage statistics</em> in the app's
       settings — this stops collection immediately and deletes events not yet sent. Events
       already sent are not linked to your name or e-mail; they are deleted automatically after
       14 months. Because we cannot tell which of them came from you, switching the statistics
       off is the way to make sure nothing more is collected.</li>
-  <li><strong>Purchases of Plus:</strong> on request we delete your record at RevenueCat.
+  <li><strong>Purchases of Plus or Coach:</strong> on request we delete your record at RevenueCat.
+      So that we can find it, include the order number (GPA.…) from the receipt Google Play e-mailed you.
       Payment records that tax and accounting law requires us or Google to keep are kept for
       the period that law sets.</li>
 </ul>
 
 <h2>Children</h2>
 <p>Double Progression is not directed at children under 13 and we do not knowingly collect
-data from children.</p>
+data from children. A trainer can keep a profile of a younger client on their own phone; we do not receive
+that profile, and the trainer is responsible for it.</p>
 
 <h2>Changes to this policy</h2>
 <p>If the app ever begins to collect anything new, this page will be updated before that
@@ -200,6 +280,23 @@ purchases. The app states this on the Plus screen, next to the purchase button.<
 to subscriptions.</p>
 <p>28 October 2026: added "Usage statistics" — anonymous app events via Google Analytics for
 Firebase, which can be turned off in settings. Training data still never leaves the phone.</p>
+<p>9 November 2026: the list of what the usage statistics contain is now exact. Earlier text
+did not mention that a finished workout reports its duration and the number of exercises and
+sets, or that a completed skill-tree node reports its tree and level. Nothing new is collected
+by this change; weights, reps and body data are still never sent.</p>
+<p>11 November 2026: the list now also names two purchase results that were already reported
+but not listed — a payment awaiting approval and a product already owned on your Google Play
+account. Nothing new is collected.</p>
+<p>30 December 2026 (version 2.0.0): added coach mode (client data kept on the trainer's phone), sharing
+plans and summaries, backup to a file, importing files and the Coach subscription. Android's system backup is
+described more precisely, and Google Drive backup is marked as not available. The list of usage statistics now
+names all the events the app sends, including those for coach mode, backup, plan files and the new intro.
+Weights, reps, body data, notes and names are still never part of the statistics.</p>
+
+<h2>Your rights</h2>
+<p>You have the right to ask for access to, correction, erasure, restriction or a copy of your data, to object,
+and to complain to a supervisory authority — in Slovakia the Office for Personal Data Protection
+(<a href="https://dataprotection.gov.sk">dataprotection.gov.sk</a>).</p>
 
 <h2>Contact</h2>
 <p>Questions about privacy, or anything in this policy:
@@ -207,24 +304,28 @@ Firebase, which can be turned off in settings. Training data still never leaves 
 
 <hr>
 
-<h1>Zásady ochrany osobných údajov</h1>
-<p class="sub">Double Progression · aktualizované 28. októbra 2026</p>
+<div lang="sk">
+<h1 id="sk">Zásady ochrany osobných údajov</h1>
+<p class="sub">Double Progression · aktualizované 30. decembra 2026 · verzia appky 2.0.0</p>
 
 <div class="card">
   <p class="lead" style="margin:0"><strong>Tvoje tréningy zostávajú v telefóne.</strong>
-  Nie je tu účet, ktorý by si si zakladal, žiadna reklama a žiadny náš server, na ktorý by
-  tvoje tréningy odchádzali. Série, telesné údaje a poznámky z telefónu neodchádzajú —
-  pokiaľ si sám nezapneš zálohu. Appka posiela anonymné štatistiky používania (ktoré
-  obrazovky sa otvárajú, kde ľudia skončia), ktoré sa dajú vypnúť v nastaveniach, a kúpu
-  Plus spracúva Google Play a overuje RevenueCat — viď nižšie.</p>
+  Nie je tu účet, ktorý by si si zakladal, žiadna reklama a žiadny náš server, na ktorý by odchádzali
+  tvoje tréningy alebo údaje tvojich klientov. Váhy, opakovania, telesné údaje a poznámky odídu z telefónu
+  len vtedy, keď ich sám pošleš alebo zálohuješ (súbor, zdieľanie, kalendár), alebo cez zálohu samotného
+  Androidu, ak ju máš zapnutú. Appka posiela anonymné štatistiky používania (ktoré
+  obrazovky sa otvárajú, kde ľudia skončia, ako dlho trval dokončený tréning a koľko mal cvikov a sérií),
+  ktoré sa dajú vypnúť v nastaveniach, a kúpu Plus a Coach
+  spracúva Google Play a overuje RevenueCat — viď nižšie.</p>
 </div>
 
-<p>Tieto zásady sa týkajú mobilnej aplikácie Double Progression pre Android a iOS, ktorú vydáva
+<p>Tieto zásady sa týkajú mobilnej aplikácie Double Progression pre Android, ktorú vydáva
 <strong>Martin Lancarič</strong>.</p>
 
 <h2>Čo si appka ukladá v telefóne</h2>
-<p>Všetko nižšie sa zapisuje do súkromného úložiska aplikácie v tvojom telefóne. Nikam sa
-to neposiela, iné aplikácie sa k tomu nedostanú a pri odinštalovaní to zmizne.</p>
+<p>Všetko nižšie sa zapisuje do súkromného úložiska aplikácie v tvojom telefóne. Okrem pár hodnôt
+vymenovaných nižšie pri štatistikách používania sa nám z toho neposiela nič, iné aplikácie sa k tomu
+nedostanú a pri odinštalovaní to z telefónu zmizne. Ako môžu údaje opustiť telefón, je opísané nižšie.</p>
 
 <table>
 <tr><th>Čo</th><th>Načo to appke je</th></tr>
@@ -233,27 +334,61 @@ to neposiela, iné aplikácie sa k tomu nedostanú a pri odinštalovaní to zmiz
 <tr><td>Pohlavie, ak ho uvedieš</td><td>Jediné použitie sú silové normy, ktoré sa podľa pohlavia líšia. Na to, čo ti appka predpíše na tréning, nemá vplyv.</td></tr>
 <tr><td>Odcvičené a naplánované dni, poznámky, regenerácia</td><td>Kalendár, séria, plánovanie</td></tr>
 <tr><td>Tvoje plány a nastavenia</td><td>Aby appka fungovala tak, ako si ju nechal</td></tr>
+<tr><td>Stav nákupu Plus alebo Coach</td><td>Aby platené funkcie fungovali aj bez internetu</td></tr>
+<tr><td>Ak je zapnutá synchronizácia s kalendárom: názov vybraného kalendára a jeho účtu (môže to byť tvoj e-mail), ID udalostí, ktoré appka vytvorila, a identifikátor telefónu</td><td>Aby udalosti ostali aktuálne a appka spoznala, že sa presunula na iný telefón. Nič z toho sa nám neposiela.</td></tr>
+<tr><td>V trénerskom režime: profily a karty klientov, šablóny plánov, voliteľný PIN a identifikátor tvojho telefónu</td><td>Aby tréner mohol klientom plánovať a zapisovať (viď nižšie). Identifikátor sa nám neposiela; appka podľa neho len spozná, že sa presunula na nový telefón bez súborov klientov.</td></tr>
 </table>
+
+<p>Čokoľvek z toho vymažeš v appke a odinštalovanie odstráni z telefónu všetko. Systémová záloha Androidu
+a súbory, ktoré si sám uložil alebo poslal, sú samostatné kópie — viď nižšie.</p>
+
+<h2 id="trener">Trénerský režim: údaje o tvojich klientoch</h2>
+<p>Keď zapneš trénerský režim, môžeš mať v telefóne profily iných ľudí: meno, tréningový denník (váhy,
+opakovania, telesná hmotnosť, výška, pohlavie, poznámky), plány a kartu klienta s cieľom, očakávaniami,
+rokom narodenia, predvoľbami tréningu, vynechanými cvikmi, voľnou poznámkou a <strong>zraneniami
+a obmedzeniami</strong>. Môžeš si uložiť aj vlastné šablóny plánov.</p>
+<ul>
+  <li>Toto všetko je uložené len v tvojom telefóne a my k tomu nemáme prístup. Štatistiky používania nikdy
+      neobsahujú meno klienta ani nič z jeho karty. Môžu však obsahovať pár čísel o tréningu klienta, napríklad
+      jeho dĺžku a počet cvikov a sérií (vymenované nižšie).</li>
+  <li>Z telefónu to môže odísť len spôsobmi opísanými nižšie: plán alebo súhrn, ktorý pošleš, záloha do
+      súboru, ktorú vytvoríš, a pri zozname mien klientov a šablónach aj systémová záloha Androidu.</li>
+  <li><strong>Za údaje svojich klientov zodpovedáš ty.</strong> Zranenia sú zdravotné údaje a potrebuješ na
+      ne výslovný súhlas klienta. V appke si zaznačíš, že klient súhlasil a kedy, a appka ti to pripomenie,
+      ale súhlas za teba nezíska a uloženie nezablokuje.</li>
+  <li>Zmazaním klienta v appke sa jeho údaje odstránia z telefónu. Zálohy a súbory s plánom, ktoré si už
+      uložil alebo poslal, sa nezmenia.</li>
+  <li>Si klient trénera, ktorý appku používa? O zobrazenie, opravu alebo zmazanie údajov požiadaj svojho
+      trénera. My ich nemáme.</li>
+</ul>
 
 <h2>Čo môže opustiť telefón — a len keď o to požiadaš</h2>
 
-<h3>Záloha na tvoj Google Disk</h3>
-<p>Predvolene vypnuté. Keď to zapneš, appka ťa prihlási cez Google a zapíše kópiu tvojich
-tréningových dát na <strong>tvoj vlastný Google Disk</strong>, do skrytého priečinka
-aplikácie (<code>appDataFolder</code>).</p>
-<ul>
-  <li>Žiada sa oprávnenie <code>drive.appdata</code> — najužšie, aké Google Disk ponúka.
-      Appka <strong>nevidí, nečíta a ani nevypíše žiadny iný súbor</strong> na tvojom Disku.</li>
-  <li>Záloha leží na tvojom Disku, pod tvojím účtom. Nemáme server ani kópiu a nevieme
-      si ju prečítať.</li>
-  <li>Tvoja e-mailová adresa sa v appke zobrazí, aby si vedel, ktorý účet je pripojený.
-      Drží sa len v pamäti, neukladá sa a nikam sa neposiela.</li>
-  <li>Kedykoľvek sa dá odpojiť a zálohu zmazať v nastaveniach svojho Google účtu.</li>
-</ul>
+<h3>Poslanie plánu alebo súhrnu</h3>
+<p>Tréner môže poslať plán klienta ako súbor alebo mesačný súhrn ako text cez ponuku zdieľania v telefóne.
+Nič sa nepošle, kým si nevyberieš appku a príjemcu; ďalej s tým tá appka narába podľa vlastných pravidiel.
+Súbor obsahuje plán s poznámkami pri cvikoch, interné číslo plánu, číslo verzie a čas vytvorenia. Denník ani
+karta klienta v ňom nie sú. Meno klienta sa do názvu súboru pridá, len ak to zaškrtneš. Pred odoslaním
+skontroluj, či v názve plánu a v poznámkach nie je nič, čo posielať nechceš. Mesačný súhrn obsahuje len
+obdobie a počty (aktívne dni, tréningy podľa plánu, série, rôzne cviky), bez mena a poznámok.</p>
 
-<h3>Kúpa Plus (nákupy v aplikácii)</h3>
-<p>Len ak otvoríš obrazovku Plus, kúpiš alebo obnovíš nákup, alebo máš aktívne predplatné
-Plus. Kto nič z toho neurobí, s týmito službami sa appka nikdy nespojí.</p>
+<h3>Záloha do súboru alebo schránky</h3>
+<p>Len keď o to požiadaš. Zálohu môžeš uložiť na miesto, ktoré si vyberieš, poslať cez ponuku zdieľania alebo
+skopírovať do schránky. Obsahuje tvoje tréningové dáta a v trénerskom režime aj <strong>všetky údaje klientov
+vrátane zranení</strong>. Je skomprimovaná, ale <strong>nie je šifrovaná</strong>, tak ju odkladaj na bezpečné
+miesto. Zálohu s klientmi do schránky skopírovať nejde.</p>
+
+<h3>Import súboru</h3>
+<p>Môžeš obnoviť zálohu alebo importovať plán zo súboru, ktorý vyberieš, alebo otvoriť súbor s plánom z inej
+appky v Double Progression. Súbor sa prečíta v telefóne a nikam sa nenahráva.</p>
+
+<h3>Záloha na Google Disk</h3>
+<p><strong>V aktuálnej verzii appky nie je dostupná.</strong> Na Google Disk sa nič nenahráva. Ak ju neskôr
+zapneme, túto stránku najprv aktualizujeme.</p>
+
+<h3>Kúpa Plus alebo Coach (nákupy v aplikácii)</h3>
+<p>Len ak otvoríš obrazovku Plus alebo Coach, kúpiš alebo obnovíš nákup, alebo máš aktívny Plus či Coach.
+Ak nič z toho neurobíš, appka sa s týmito službami nikdy nespojí.</p>
 <ul>
   <li><strong>Google Play</strong> spracúva platbu. Údaje o karte a fakturácii dostane len
       Google, my ich nikdy nevidíme. Platia pre ne zásady Googlu.</li>
@@ -262,11 +397,11 @@ Plus. Kto nič z toho neurobí, s týmito službami sa appka nikdy nespojí.</p>
       e-mail ani účet Google), údaje o nákupe a predplatnom (produkt, cena, mena, dátumy,
       číslo objednávky), základné technické údaje (verzia appky, verzia Androidu, krajina
       a jazyk obchodu) a — ako pri každom spojení — tvoju IP adresu.</li>
-  <li>Ak si Plus kúpil (predplatné aj navždy), appka sa pri spustení RevenueCatu opýta, či
+  <li>Ak si kúpil Plus (predplatné aj navždy) alebo Coach (predplatné), appka sa pri spustení RevenueCatu opýta, či
       stále platí, aby sa predplatné zrušené alebo nákup vrátený mimo appky skončil aj
       v appke.</li>
   <li>RevenueCat je náš sprostredkovateľ. <strong>Tvoje tréningové dáta nedostane</strong> —
-      žiadne série, telesnú hmotnosť, výšku ani plány. Jeho zásady:
+      žiadne série, telesnú hmotnosť, výšku ani plány — a ani údaje klientov. Jeho zásady:
       <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</li>
   <li>Záznamy o nákupoch sa uchovávajú, kým sú potrebné na poskytnutie toho, čo si kúpil, a
       ako vyžadujú daňové a účtovné predpisy. O ich zmazanie môžeš požiadať na adrese nižšie.</li>
@@ -277,14 +412,54 @@ Plus. Kto nič z toho neurobí, s týmito službami sa appka nikdy nespojí.</p>
 používania</em>). Pomáhajú nám zistiť, kde sa ľudia zasekávajú — napríklad koľkí dokončia
 úvod, zostavia si plán alebo dokončia prvý tréning.</p>
 <ul>
-  <li><strong>Čo sa posiela:</strong> udalosti v appke, napr. „zobrazená 2. strana úvodu",
-      „otvorený sprievodca plánom", „tréning začatý / dokončený", „otvorená obrazovka Plus";
-      pár volieb potrebných na ich vyhodnotenie (počet tréningových dní a minút zo
-      sprievodcu, cieľ a skúsenosť, názov hotového plánu); a technické údaje, ktoré Firebase
-      zbiera sám — náhodný identifikátor inštalácie, model zariadenia, verzia Androidu,
-      verzia appky, jazyk, približná krajina/región odvodená z IP adresy a čas strávený v appke.</li>
-  <li><strong>Čo sa neposiela nikdy:</strong> zapísané série, váhy, telesná hmotnosť, výška,
-      pohlavie, poznámky, obsah tvojich plánov, meno ani e-mail.</li>
+  <li><strong>Čo sa posiela:</strong> udalosti v appke, každá len s pár hodnotami uvedenými tu:
+    <ul>
+      <li>úvod: „zobrazená N. strana", „preskočené na strane N", „úvod dokončený", prvé ťuknutie na
+          ukážku plánu (nie to, čo si vybral) a ako si sa rozhodol začať (vygenerovaný plán, hotový alebo
+          vlastný plán, import zo súboru, rýchly zápis, trénerský režim, preskočiť);</li>
+      <li>sprievodca plánom: otvorený, prechod na druhý krok, „Zostaviť plán" s počtom
+          tréningových dní v týždni, minút na tréning, cieľom, úrovňou skúseností a — pri cieli
+          „prvok" — ktorý strom (v profile klienta sa z týchto odpovedí neposiela nič); uložený
+          vygenerovaný alebo vlastný plán;</li>
+      <li>prvý tréning po uložení plánu: na ktorý deň si si ho naplánoval (len „dnes", „zajtra" alebo
+          „neskôr", nikdy dátum ani čas), alebo že si tento krok preskočil;</li>
+      <li>plány: ktorý hotový plán sa nastavil ako aktívny (jeho názov, alebo len „vlastný" /
+          „vygenerovaný");</li>
+      <li>tréningy: otvorený tréning (s rovnakým názvom plánu), prvá odškrtnutá séria, séria uložená
+          v rýchlom zápise, potvrdený tréning z rýchleho zápisu;</li>
+      <li><strong>dokončený tréning:</strong> názov plánu, ako dlho tréning trval v sekundách
+          (od jeho otvorenia, najviac 4 hodiny), <em>koľko</em> cvikov si odcvičil a <em>koľko</em>
+          sérií si odškrtol — iba tieto počty, nikdy nie to, čo si zdvíhal;</li>
+      <li><strong>splnený uzol:</strong> ktorý strom zručností a ktorá úroveň (ako ďaleko ľudia v
+          stromoch dôjdu);</li>
+      <li>vstupný test: ktorá kategória sa otvorila a či sa výsledok použil;</li>
+      <li>Plus a Coach: otvorená obrazovka nákupu (a ktorá funkcia k nej priviedla), ťuknutie na kúpu a
+          výsledok (úspech, zrušené, nedostupné, čaká na schválenie, už vlastnené — produkt už je na tvojom
+          účte Google Play), s druhom predplatného a tým, či šlo o Plus alebo Coach;</li>
+      <li>záloha: že sa záloha vytvorila (uložená do súboru, poslaná alebo skopírovaná do schránky) alebo
+          obnovila (zo súboru či zo schránky a či sa to podarilo) — nikdy nie jej obsah;</li>
+      <li>súbory s plánom: že sa plán poslal (názov hotového plánu, alebo len „vlastný" / „vygenerovaný")
+          alebo importoval (uložený, nahradený, už si ho mal, alebo sa to nepodarilo, s krátkym kódom chyby,
+          napr. „nie je to plán" alebo „súbor je priveľký");</li>
+      <li>trénerský režim: zapnutý alebo vypnutý; klient pridaný, archivovaný alebo zmazaný; prepnutie medzi
+          tebou a klientom (len ktorým smerom); vstupný formulár otvorený, uložený alebo preskočený; ako sa
+          začal plán klienta (od nuly, generátor, šablóna, import); šablóna uložená, použitá alebo zmazaná —
+          žiadne mená, identifikátory ani odpovede;</li>
+      <li>udalosti o tréningoch, plánoch, stromoch a vstupných testoch nesú aj to, či sa stali v tvojom
+          profile alebo v profile klienta (len „owner" alebo „client"). Keď teda tréner zapisuje tréning
+          klienta, jeho dĺžka a počet cvikov a sérií sa pošlú rovnako;</li>
+      <li>ktoré obrazovky sa otvárajú (ich interné názvy, napr. „plan", „trees", „clients"), či máš Plus
+          (žiadne / mesačné / ročné / navždy) a Coach (žiadne / mesačné / ročné) a či je zapnutý trénerský
+          režim;</li>
+    </ul>
+    a technické údaje, ktoré Firebase zbiera sám — náhodný identifikátor inštalácie, model
+    zariadenia, verzia Androidu, verzia appky, jazyk, približná krajina/región odvodená z IP
+    adresy a čas strávený v appke. Dĺžka a počty cvikov a sérií dokončeného tréningu sa môžu
+    považovať za informáciu o fyzickej aktivite (Google Play ju volá „informácie o fitnes"); preto
+    ju uvádzame tu aj vo formulári Bezpečnosť údajov v Google Play.</li>
+  <li><strong>Čo sa neposiela nikdy:</strong> zapísané váhy ani iná záťaž, opakovania jednotlivých
+      sérií, RPE, telesná hmotnosť, výška, pohlavie, poznámky, obsah ani názvy tvojich vlastných
+      plánov, názvy cvikov z denníka, meno ani e-mail, a nič, čo by prezradilo klienta alebo bolo z jeho karty.</li>
   <li>Reklamný identifikátor sa nezbiera, reklamná personalizácia je vypnutá, Google signals
       sú vypnuté a údaje sa neprepájajú s Google Ads.</li>
   <li><strong>Google Ireland Ltd. / Google LLC</strong> údaje spracúvajú ako náš
@@ -309,11 +484,13 @@ udalosti na servery toho účtu, rovnako ako každú udalosť, ktorú si pridá�
 sa neposiela nič.</p>
 
 <h3>Systémová záloha Androidu</h3>
-<p>Ak máš v telefóne zapnutú zálohu Androidu, sú v nej aj nastavenia a tréningové dáta
-appky, takže sa ti vrátia pri nastavení nového telefónu. Túto zálohu robí Android do tvojho
-účtu Google, je šifrovaná end-to-end kódom, vzorom alebo heslom zámky obrazovky a vytvorí
-sa len na telefóne, ktorý takéto šifrovanie podporuje. Nevieme si ju prečítať my ani Google.
-Ovládaš ju v nastaveniach zálohy v telefóne.</p>
+<p>Ak máš v telefóne zapnutú zálohu Androidu, sú v nej nastavenia appky a <strong>tvoje vlastné</strong>
+tréningové dáta, takže sa ti vrátia pri nastavení nového telefónu. V trénerskom režime je v nej aj
+<strong>zoznam mien klientov</strong> a tvoje šablóny plánov, ale <strong>nie</strong> denníky ani karty
+klientov — na tie použi zálohu do súboru. Cloudovú zálohu robí Android do tvojho účtu Google, je šifrovaná
+end-to-end kódom, vzorom alebo heslom zámky obrazovky a vytvorí sa len na telefóne, ktorý takéto šifrovanie
+podporuje. Nevieme si ju prečítať my ani Google. Pri priamom prenose z telefónu do telefónu sa to isté
+skopíruje rovno do nového. Ovládaš to v nastaveniach telefónu.</p>
 
 <h2>Čo appka nerobí nikdy</h2>
 <ul>
@@ -321,17 +498,19 @@ Ovládaš ju v nastaveniach zálohy v telefóne.</p>
   <li>Žiadne sledovanie naprieč inými appkami či webmi</li>
   <li>Žiadna služba na hlásenie pádov</li>
   <li>Žiadne účty na našej strane; neprevádzkujeme server, na ktorom by tvoje dáta ležali</li>
-  <li>Žiadny predaj údajov, nikdy. Jediné vonkajšie služby sú Google Play a RevenueCat pri
-      nákupoch a Firebase pri štatistikách používania, ako je opísané vyššie</li>
+  <li>Žiadny predaj údajov, nikdy. Appka používa Google Play a RevenueCat pri nákupoch a Firebase pri
+      štatistikách používania, ako je opísané vyššie. Môže ťa tiež požiadať o hodnotenie v okne Google Play.
+      Odkazy, na ktoré ťukneš (napr. vyhľadanie videa s technikou na YouTube), sa otvoria v prehliadači alebo
+      v inej appke a platia pre ne ich pravidlá</li>
   <li>Žiadny prístup k polohe, kontaktom, mikrofónu, fotoaparátu ani fotkám</li>
 </ul>
 
 <h2>Uchovávanie a mazanie</h2>
-<p>Tréningové dáta neuchovávame, lebo žiadne nedostávame. Štatistiky používania sa
-uchovávajú 14 mesiacov. Záznamy o nákupoch opisuje časť
-„Kúpa Plus" vyššie. Dáta v telefóne trvajú, kým ich nezmažeš v
-appke alebo appku neodinštaluješ. Záloha na Google Disku trvá, kým ju nezmažeš vo svojom
-Google účte — v nastaveniach pripojených aplikácií a ich dát.</p>
+<p>Tréningový denník neuchovávame, lebo ho nedostávame — len štatistiky používania opísané
+vyššie, ktoré sa uchovávajú 14 mesiacov. Záznamy o nákupoch opisuje časť
+„Kúpa Plus alebo Coach" vyššie. Dáta v telefóne vrátane údajov klientov trvajú, kým ich nezmažeš v
+appke alebo appku neodinštaluješ. Zálohy a súbory s plánom trvajú, kým ich nezmažeš tam, kam si ich uložil
+alebo poslal.</p>
 
 <h2 id="vymazanie">Vymazanie údajov</h2>
 <p>O vymazanie údajov požiadaš e-mailom na
@@ -339,21 +518,25 @@ Google účte — v nastaveniach pripojených aplikácií a ich dát.</p>
 s predmetom „Vymazať údaje". Účet nepotrebuješ a dôvod uvádzať nemusíš. Odpovieme do 30 dní.</p>
 <ul>
   <li><strong>Tréningové dáta</strong> (série, hmotnosť, plány, poznámky) sú len v telefóne:
-      vymažeš ich v appke alebo odinštalovaním. Zálohu na Google Disku zmažeš v nastaveniach
-      Google účtu, v dátach pripojených aplikácií.</li>
+      vymažeš ich v appke alebo odinštalovaním. Súbory so zálohou zmaž tam, kam si ich uložil, systémovú
+      zálohu Androidu v nastaveniach zálohy v telefóne.</li>
+  <li><strong>Údaje klientov (trénerský režim):</strong> zmaž klienta v appke alebo appku odinštaluj. Zálohy a
+      súbory s plánom zmaž tam, kam si ich uložil alebo poslal.</li>
   <li><strong>Štatistiky používania:</strong> vypni <em>Štatistiky používania</em> v
       nastaveniach appky — zber sa zastaví hneď a zmažú sa aj udalosti, ktoré ešte neodišli.
       Odoslané udalosti nie sú spojené s tvojím menom ani e-mailom a automaticky sa zmažú po
       14 mesiacoch. Keďže nevieme rozlíšiť, ktoré pochádzajú od teba, istotu, že sa už nič
       nezbiera, dá vypnutie štatistík.</li>
-  <li><strong>Nákupy Plus:</strong> na žiadosť vymažeme tvoj záznam v RevenueCat. Platobné
+  <li><strong>Nákupy Plus alebo Coach:</strong> na žiadosť vymažeme tvoj záznam v RevenueCat.
+      Aby sme ho našli, pripíš číslo objednávky (GPA.…) z potvrdenia, ktoré ti poslal Google Play. Platobné
       záznamy, ktoré nám alebo Google ukladá daňový a účtovný zákon, sa uchovávajú po dobu,
       ktorú zákon určuje.</li>
 </ul>
 
 <h2>Deti</h2>
 <p>Double Progression nie je určená deťom do 13 rokov a od detí vedome nezbierame žiadne
-údaje.</p>
+údaje. Tréner môže mať vo svojom telefóne profil mladšieho klienta; ten profil nedostávame a zodpovedá zaň
+tréner.</p>
 
 <h2>Zmeny týchto zásad</h2>
 <p>Ak by appka niekedy začala zbierať niečo nové, táto stránka sa aktualizuje ešte pred
@@ -365,10 +548,29 @@ predplatného.</p>
 <p>28. októbra 2026: pribudli „Štatistiky používania" — anonymné udalosti z appky cez Google
 Analytics for Firebase, vypnuteľné v nastaveniach. Tréningové dáta z telefónu stále
 neodchádzajú.</p>
+<p>9. novembra 2026: zoznam toho, čo štatistiky obsahujú, je teraz presný. Predchádzajúci text
+neuvádzal, že dokončený tréning hlási dĺžku a počet cvikov a sérií a že splnený uzol v strome
+hlási strom a úroveň. Touto zmenou sa nezbiera nič nové; váhy, opakovania a telesné údaje sa
+stále neposielajú nikdy.</p>
+<p>11. novembra 2026: zoznam teraz uvádza aj dva výsledky nákupu, ktoré sa už hlásili, ale neboli
+vymenované — platbu čakajúcu na schválenie a produkt, ktorý už máš na účte Google Play.
+Nezbiera sa nič nové.</p>
+<p>30. decembra 2026 (verzia 2.0.0): pribudli trénerský režim (údaje klientov v telefóne trénera), posielanie
+plánov a súhrnov, záloha do súboru, import súborov a predplatné Coach. Presnejšie je opísaná systémová záloha
+Androidu a záloha na Google Disk je označená ako nedostupná. Zoznam štatistík teraz vymenúva všetky udalosti,
+ktoré appka posiela, vrátane trénerského režimu, zálohy, súborov s plánom a nového úvodu. Váhy, opakovania,
+telesné údaje, poznámky ani mená v štatistikách stále nie sú.</p>
+
+<h2>Tvoje práva</h2>
+<p>Máš právo žiadať o prístup k svojim údajom, ich opravu, vymazanie, obmedzenie spracúvania alebo kópiu,
+namietať a podať sťažnosť dozornému úradu — na Slovensku je to Úrad na ochranu osobných údajov
+(<a href="https://dataprotection.gov.sk">dataprotection.gov.sk</a>).</p>
 
 <h2>Kontakt</h2>
 <p>Otázky k súkromiu alebo k čomukoľvek v týchto zásadách:
 <a href="mailto:matolanco@gmail.com">matolanco@gmail.com</a></p>
+
+</div>
 
 <footer>© 2026 Martin Lancarič</footer>
 
